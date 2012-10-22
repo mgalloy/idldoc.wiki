@@ -49,7 +49,7 @@ IDLdoc 3.4.3
 IDLdoc 3.4.2
 ------------
 
-* ` IDLdoc 3.4.2 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.2.zip>`_
+* `IDLdoc 3.4.2 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.2.zip>`_
 * `IDLdoc 3.4.2 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.2-src.zip>`_
 
 *Released December 12, 2011*
@@ -60,8 +60,8 @@ IDLdoc 3.4.2
 IDLdoc 3.4.1
 ------------
 
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.1.zip IDLdoc 3.4.1]
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.1-src.zip IDLdoc 3.4.1 source]
+* `IDLdoc 3.4.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.1.zip>`_ 
+* `IDLdoc 3.4.1 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.1-src.zip>`_
 
 *Released November 28, 2011*
 
@@ -72,8 +72,8 @@ IDLdoc 3.4.1
 IDLdoc 3.4
 ----------
 
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.zip IDLdoc 3.4]
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4-src.zip IDLdoc 3.4 source]
+* `IDLdoc 3.4 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4.zip>`_
+* `IDLdoc 3.4 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.4-src.zip>`_
 
 *Released November 21, 2011*
 
@@ -103,8 +103,8 @@ IDLdoc 3.4
 IDLdoc 3.3.1
 ------------
 
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.1.zip IDLdoc 3.3.1]
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.1-src.zip IDLdoc 3.3.1 source]
+* `IDLdoc 3.3.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.1.zip>`_ 
+* `IDLdoc 3.3.1 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.1-src.zip>`_
 
 *Released January 8, 2011*
 
@@ -117,8 +117,8 @@ IDLdoc 3.3.1
 IDLdoc 3.3
 ----------
 
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.zip IDLdoc 3.3]
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3-src.zip IDLdoc 3.3 source]
+* `IDLdoc 3.3 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3.zip>`_
+* `IDLdoc 3.3 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.3-src.zip>`_
 
 *Released October 20, 2010*
 
@@ -166,8 +166,8 @@ IDLdoc 3.3
 IDLdoc 3.2
 ----------
 
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.2.zip?format=raw IDLdoc 3.2]
-  * [http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.2-src.zip?format=raw IDLdoc 3.2 source]
+* `IDLdoc 3.2 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.2.zip>`_
+* `IDLdoc 3.2 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.2-src.zip>`_
 
 *Released June 5, 2009*
 
