@@ -204,6 +204,8 @@ IDLdoc 3.1.1
 * `IDLdoc 3.1.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.1.1.zip>`_
 * `IDLdoc 3.1.1 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.1.1-src.zip>`_
 
+*Released June 19, 2008*
+
 * IDLdoc 3.1.1 fixes a bug with losing the name of methods.
 
 
@@ -236,6 +238,8 @@ IDLdoc 3.0.2
 * `IDLdoc 3.0.2 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.0.2.zip>`_
 * `IDLdoc 3.0.2 source <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.0.2-src.zip>`_
 
+*Released early 2008*
+
 * IDLdoc 3.0.2 fixed some minor bugs.
 
 
@@ -244,6 +248,8 @@ IDLdoc 3.0.1
 
 * `IDLdoc 3.0.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.0.1.zip>`_
 * `IDLdoc 3.0.1 source<http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.0.1-src.zip>`_
+
+*Released early 2008*
 
 IDLdoc 3.0.1 was a minor update to IDLdoc to allow IDLdoc to be updated via the IDL Workbench.
 
