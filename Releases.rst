@@ -1,3 +1,32 @@
+IDLdoc 3.6.0
+------------
+
+* `IDLdoc 3.5.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.5.1.zip>`_
+
+*Released June 10, 2014*
+
+* Checks for updates when using the VERSION keyword.
+
+* Added Exelis VIS Doc Center output.
+
+* Provides links to IDL library routines referenced in rst markup code syntax.
+
+* HTML rst markup directive to include HTML directly into output (contributed
+  by Phillip Bitzer).
+
+* Reporting only non-empty, non-comment lines in routines/files now.
+
+* Improved algorithm for computing cyclomatic complexity and also reporting
+  modified cyclomatic complexity.
+
+* Updated to MathJax 2.0 and using the complete MathJax distribution for better
+  LaTeX rendering.
+
+* Listing methods inherited from parent classes.
+
+* Miscellaneous bug fixes.
+
+
 IDLdoc 3.5.1
 ------------
 
@@ -28,8 +57,8 @@ IDLdoc 3.5.0
 * Added hide/show prompts in code snippets in HTML output from rst markup
   comments.
 
-* Allow markup in Uses tag when using the rst markup parser. Note: the Uses 
-  tag is for a list of files or routines optionally separated by commas, plain 
+* Allow markup in Uses tag when using the rst markup parser. Note: the Uses
+  tag is for a list of files or routines optionally separated by commas, plain
   text will have commas inserted between words.
 
 * Fixed errors in LaTeX output.
@@ -65,7 +94,7 @@ IDLdoc 3.4.1
 
 *Released November 28, 2011*
 
-* Fixed another bug where parsing rst Requires tag would cause IDLdoc to 
+* Fixed another bug where parsing rst Requires tag would cause IDLdoc to
   crash.
 
 
@@ -79,7 +108,7 @@ IDLdoc 3.4
 
 * Allow LaTeX equation formatting.
 
-* Fix for bug where links to routines, files, etc. in directory overview 
+* Fix for bug where links to routines, files, etc. in directory overview
   comments on the overview page were not correct.
 
 * Adding links to parent items in index entries.
@@ -137,7 +166,7 @@ IDLdoc 3.3
   `ROUTINE_LINE_CUTOFFS` to a two-element array indicating the number of lines
   that needs to be exceeded before the routine has a warning or is flagged.
 
-* McCabe complexity computed for each routine when `STATISTICS` set. Added 
+* McCabe complexity computed for each routine when `STATISTICS` set. Added
   `COMPLEXITY_CUTOFFS` keyword to control level of warning for complexity. Set
   `COMPLEXITY_CUTOFFS` to a two-element array indicating the complexity that
   needs to be exceeded before the routine has a warning or is flagged.
@@ -147,11 +176,11 @@ IDLdoc 3.3
 * Improved rst markup style. Headings can be created by underlining with "="
   (for level 1 headings), "-" (level 2), or "~" (level 3). Links can be done
   explicitly via `my website <michaelgalloy.com>` or looked up in the scope
-  of the comment's context, like `my_routine`. Added title directive so that 
+  of the comment's context, like `my_routine`. Added title directive so that
   `.idldoc` files can have a separate title to be display (instead of just their
   filename).
 
-* Added a preformatted markup style which is nearly equivalent to verbatim, 
+* Added a preformatted markup style which is nearly equivalent to verbatim,
   but also makes HTML output respect line-breaks.
   
 * Added author, copyright, history, and version tags to the overview file
@@ -188,12 +217,12 @@ IDLdoc 3.2
   2 for level 1 items plus parameters, keywords, fields, properties, and sav
   file variables
 
-* Adds links to names of routines and classes found in the Uses section for 
+* Adds links to names of routines and classes found in the Uses section for
   routines and files.
 
-* Added color output in the output log for errors and warnings if the 
-  `COLOR_OUTPUTLOG` keyword is set or if the `MG_TERMISTTY` routine is present and
-  returns true. 
+* Added color output in the output log for errors and warnings if the
+  `COLOR_OUTPUTLOG` keyword is set or if the `MG_TERMISTTY` routine is present
+  and returns true.
 
 * Miscellaneous small bug fixes.
 
@@ -225,7 +254,7 @@ IDLdoc 3.1 provides some rst markup features to provide compatibility with an up
 * In rst markup, illegal characters like < and > are automatically converted
   to character entities.
 
-* Added `:Description:` tag for compatibility with IDL Workbench update. 
+* Added `:Description:` tag for compatibility with IDL Workbench update.
 
 * Changed default markup parser to rst when format parser is rst.
 
@@ -251,11 +280,13 @@ IDLdoc 3.0.1
 
 *Released Feburary 4, 2008*
 
-IDLdoc 3.0.1 was a minor update to IDLdoc to allow IDLdoc to be updated via the IDL Workbench.
+IDLdoc 3.0.1 was a minor update to IDLdoc to allow IDLdoc to be updated via the
+IDL Workbench.
 
-* Fixed a bug where a property tag in a file comment followed by a regular routine (not a method) caused a crash.
+* Fixed a bug where a property tag in a file comment followed by a regular
+  routine (not a method) caused a crash.
 
-* Fixed typos and made some additions to the help. 
+* Fixed typos and made some additions to the help.
 
 
 IDLdoc 3.0
@@ -268,14 +299,14 @@ IDLdoc 3.0
 
 There are many changes in IDLdoc 3.0.
 
-* IDLdoc 3.0 is completely rewritten from scratch. It is released under a 
-  BSD-style open source license (see `COPYING` file for legal details). Feel 
-  free to make modifications to the source code. If you add something cool 
+* IDLdoc 3.0 is completely rewritten from scratch. It is released under a
+  BSD-style open source license (see `COPYING` file for legal details). Feel
+  free to make modifications to the source code. If you add something cool
   that you think others would be interested, please send me a patch!
   
 * Comments inside `;+`/`;-` that are not immediately before or after a routine
   header are considered file level comments. (The file_comments tag is still
-  used, but is no longer needed.) There are also file-level tags now; any 
+  used, but is no longer needed.) There are also file-level tags now; any
   routine level tag that is reasonable on the file-level is allowed (i.e. most
   anything except params, keywords, and returns).
   
@@ -291,7 +322,7 @@ There are many changes in IDLdoc 3.0.
   `TEMPLATE_LOCATION` keyword specifies a directory for the templates to use.
   The easiest way to get started with this is to copy the provided templates
   to a new location, specify that location with the `TEMPLATE_LOCATION` keyword,
-  and start modifying those templates. 
+  and start modifying those templates.
   
   Also the `COMMENT_STYLE` keyword specifies a classname of the class to handle
   outputting other types of comments besides HTML (i.e. LaTeX, rst, etc.).
