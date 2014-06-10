@@ -1,7 +1,7 @@
 IDLdoc 3.6.0
 ------------
 
-* `IDLdoc 3.5.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.5.1.zip>`_
+* `IDLdoc 3.6.0 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.6.0.zip>`_
 
 *Released June 10, 2014*
 
