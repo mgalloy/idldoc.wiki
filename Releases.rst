@@ -1,3 +1,13 @@
+IDLdoc 3.6.1
+------------
+
+* `IDLdoc 3.6.1 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.6.1.zip>`_
+
+*Released June 11, 2014*
+
+* Fixes for missing library routines in `.sav` file.
+
+
 IDLdoc 3.6.0
 ------------
 
