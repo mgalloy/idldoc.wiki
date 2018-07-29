@@ -1,3 +1,19 @@
+IDLdoc 3.6.2
+------------
+
+* `IDLdoc 3.6.2 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.6.2.zip>`_
+
+*Released July 28, 2018*
+
+* Bug fix for image directive for image files in other directories specified
+  with a relative path (fix by Dave Gellman).
+
+* Only copying MathJax for LaTeX-style equations if not already present.
+
+* Fixed crash when invalid format/markup was specified on the docformat line of
+  a .pro file.
+
+
 IDLdoc 3.6.1
 ------------
 
