@@ -1,5 +1,5 @@
 IDLdoc 3.6.3
---------—--
+------------
 
 * `IDLdoc 3.6.3 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.6.3.zip>`_
 
