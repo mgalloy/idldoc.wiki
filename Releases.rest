@@ -1,3 +1,13 @@
+IDLdoc 3.6.4
+------------
+
+* `IDLdoc 3.6.4 <http://github.com/mgalloy/idldoc/wiki/releases/idldoc-3.6.4.zip>`_
+
+*Released February 22, 2021*
+
+* Security patch.
+
+
 IDLdoc 3.6.3
 ------------
 
